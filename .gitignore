@@ -1,0 +1,44 @@
+# Visual Studio Code
+.vscode/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# Temp
+bin/
+obj/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# ZooCode generated
+.roo/
+
+# Ollama
+*.gguf
+
+# Archives
+*.zip
+
+# PowerShell
+*.ps1xml
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
